@@ -1,0 +1,677 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0A651E65E8BD86E545518520 /* Flows.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07F50EB5F4F8EC19760E1AB8 /* Flows.swift */; };
+		2333C3BF213396FEBD4EED5A /* Words.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED2EFE83B28730102055498A /* Words.swift */; };
+		46704ACAA8A347CB339D92D6 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = A1C3B77CD4689EA6CA75A185 /* PrivacyInfo.xcprivacy */; };
+		46F10CFB3C4795BF077025AE /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 36F68FC3AC9A4D11C13DC7DF /* Assets.xcassets */; };
+		49D56339845433D06BF7D99C /* Settings.swift in Sources */ = {isa = PBXBuildFile; fileRef = AEE97C913000FE50343ED169 /* Settings.swift */; };
+		4CD7C21BBC4C3F3A54F8A8DB /* NOTICE in Resources */ = {isa = PBXBuildFile; fileRef = 541F4947942DE1376EC999FD /* NOTICE */; };
+		507389BD743E1A927AD717B0 /* AIServices.swift in Sources */ = {isa = PBXBuildFile; fileRef = F5A96641DCBBE7921A02CB44 /* AIServices.swift */; };
+		5E29C45A5EBBFB9AF021FF33 /* Experiment.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0336C0C4548162330A7FC2C /* Experiment.swift */; };
+		6685C9DD193F50CCB076C8FA /* ModelAPI.swift in Sources */ = {isa = PBXBuildFile; fileRef = BACB269C1B8811F88C39C0F7 /* ModelAPI.swift */; };
+		676CF514B0CE2CF838E9DC2D /* Panels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 143AA54A454908E9269EE221 /* Panels.swift */; };
+		6E7FB0377F5EC46DF2034277 /* Learning.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9D778838FF592DF2A177742F /* Learning.swift */; };
+		72D6B7D339E1907E1FDFAAF5 /* LessonScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07BAA97701D21EEB00124499 /* LessonScreen.swift */; };
+		928496A8862C0401A2B7C33B /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 94792389F5957B59A470E0D0 /* InfoPlist.strings */; };
+		93B92CC5F4EFF69239206A43 /* Workspace.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABC8CB4F80F906396524D25F /* Workspace.swift */; };
+		9450E9CF705A616B2CBBE66D /* Dashboard.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5A88C649A33A5677F0364DD /* Dashboard.swift */; };
+		A54FE93BC9BA22C769398A82 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = 18202F752AC5031466A406CB /* Localizable.strings */; };
+		AEC6730E15F9F537EC7ABD47 /* AccountLogin.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B24BE4A0984616DE897BD6F /* AccountLogin.swift */; };
+		BC23FA9C47C023A1D394CC2D /* AISetup.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D731544523ACA6967A3DBCE /* AISetup.swift */; };
+		BDC5D4687F9EF62D9D953D07 /* Tutor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21DA3FBE6E52B420C69B5C8F /* Tutor.swift */; };
+		C9DE1433C4DAD2ED45CF0F5E /* ConnectionForm.swift in Sources */ = {isa = PBXBuildFile; fileRef = D84B536F9DA08D48346954F3 /* ConnectionForm.swift */; };
+		CEEA94805E7E0DC6B65131B7 /* TideleafApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5808158769B1E4A8D9F8A62 /* TideleafApp.swift */; };
+		D12B86BD8AB33DF228F6D7DB /* Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = 450B5355314DFDB9B7D45603 /* Components.swift */; };
+		DDE51E78C98F5D84F958707E /* Library.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52DE6EEAFEBCCFD1D96AE5B7 /* Library.swift */; };
+		DF0C8E8044D2F7AEC2508939 /* Purchases.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BB11E6B7C8D50E919EDBAF9 /* Purchases.swift */; };
+		E547BF8300F0943798F494BB /* LICENSE in Resources */ = {isa = PBXBuildFile; fileRef = C4900CEBF48DBA7A11F4BB96 /* LICENSE */; };
+		F140CEEBF0D4017954BEA2E3 /* Art.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76DCADBE4A6B2B54B4F97D0D /* Art.swift */; };
+		F4258FDDD7C088120435D852 /* AIAccounts.plist in Resources */ = {isa = PBXBuildFile; fileRef = 1CF03DEA73FDAC9B4BEB6921 /* AIAccounts.plist */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		516FE410E3C1037A2F2C7068 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 9144081D90B76DB401DA99BD /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 8BBB79E6E6071064ABFBD69F;
+			remoteInfo = AIStudyCoach;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		005032BDC4162D9DBF2A5BCB /* Checks.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Checks.swift; sourceTree = "<group>"; };
+		07BAA97701D21EEB00124499 /* LessonScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LessonScreen.swift; sourceTree = "<group>"; };
+		07F50EB5F4F8EC19760E1AB8 /* Flows.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Flows.swift; sourceTree = "<group>"; };
+		143AA54A454908E9269EE221 /* Panels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Panels.swift; sourceTree = "<group>"; };
+		1604CEA838DC8F5D565DB3B0 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Localizable.strings; sourceTree = "<group>"; };
+		17EF6F6FF7A619546AA444A0 /* First-Use.command */ = {isa = PBXFileReference; path = "First-Use.command"; sourceTree = "<group>"; };
+		1CF03DEA73FDAC9B4BEB6921 /* AIAccounts.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = AIAccounts.plist; sourceTree = "<group>"; };
+		21DA3FBE6E52B420C69B5C8F /* Tutor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tutor.swift; sourceTree = "<group>"; };
+		36F68FC3AC9A4D11C13DC7DF /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		3718A3E4B9F60FAFEC415506 /* TideleafUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = TideleafUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		3BB11E6B7C8D50E919EDBAF9 /* Purchases.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Purchases.swift; sourceTree = "<group>"; };
+		3D731544523ACA6967A3DBCE /* AISetup.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AISetup.swift; sourceTree = "<group>"; };
+		450B5355314DFDB9B7D45603 /* Components.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components.swift; sourceTree = "<group>"; };
+		45758ED15BB07A68CB840B36 /* zh-Hant */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hant"; path = "zh-Hant.lproj/InfoPlist.strings"; sourceTree = "<group>"; };
+		45D8C1943067614E860FADD3 /* mac-preview.sh */ = {isa = PBXFileReference; lastKnownFileType = text.script.sh; path = "mac-preview.sh"; sourceTree = "<group>"; };
+		4F9D4CC2CFC9B041DAF526D2 /* verify.py */ = {isa = PBXFileReference; lastKnownFileType = text.script.python; path = verify.py; sourceTree = "<group>"; };
+		52DE6EEAFEBCCFD1D96AE5B7 /* Library.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Library.swift; sourceTree = "<group>"; };
+		541F4947942DE1376EC999FD /* NOTICE */ = {isa = PBXFileReference; path = NOTICE; sourceTree = "<group>"; };
+		5CB9520F3CF6305E6A265FC0 /* Release.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = Release.md; sourceTree = "<group>"; };
+		5E8E7C9D83CB1B44DBD3852E /* zh-Hant */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hant"; path = "zh-Hant.lproj/Localizable.strings"; sourceTree = "<group>"; };
+		60B7FB5E9CE1BE54C3FD8EB8 /* package-source.sh */ = {isa = PBXFileReference; lastKnownFileType = text.script.sh; path = "package-source.sh"; sourceTree = "<group>"; };
+		6AA597610479F513F661C55D /* Render.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Render.swift; sourceTree = "<group>"; };
+		76DCADBE4A6B2B54B4F97D0D /* Art.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Art.swift; sourceTree = "<group>"; };
+		89A415B8DC9560B5B1DD28E3 /* ko */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ko; path = ko.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		8B24BE4A0984616DE897BD6F /* AccountLogin.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccountLogin.swift; sourceTree = "<group>"; };
+		9375496F51F1CB3731E17597 /* ja */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ja; path = ja.lproj/Localizable.strings; sourceTree = "<group>"; };
+		93981223FA162E7D15937789 /* ProviderChecks.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProviderChecks.swift; sourceTree = "<group>"; };
+		9D778838FF592DF2A177742F /* Learning.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Learning.swift; sourceTree = "<group>"; };
+		A0336C0C4548162330A7FC2C /* Experiment.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Experiment.swift; sourceTree = "<group>"; };
+		A1C3B77CD4689EA6CA75A185 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		A5A88C649A33A5677F0364DD /* Dashboard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Dashboard.swift; sourceTree = "<group>"; };
+		A8240D9CA8C5847C38388429 /* Providers.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = Providers.md; sourceTree = "<group>"; };
+		AAF7AFD0BE1E4EDBA331FEB6 /* Tideleaf.storekit */ = {isa = PBXFileReference; path = Tideleaf.storekit; sourceTree = "<group>"; };
+		ABC8CB4F80F906396524D25F /* Workspace.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Workspace.swift; sourceTree = "<group>"; };
+		AD4A6AE2E017D3671492B0FC /* ja */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ja; path = ja.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		AEE97C913000FE50343ED169 /* Settings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Settings.swift; sourceTree = "<group>"; };
+		B11310AAE7F453E9045486B7 /* ios-check.sh */ = {isa = PBXFileReference; lastKnownFileType = text.script.sh; path = "ios-check.sh"; sourceTree = "<group>"; };
+		BACB269C1B8811F88C39C0F7 /* ModelAPI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModelAPI.swift; sourceTree = "<group>"; };
+		BB20A16D9FC248B52674D6E0 /* ko */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ko; path = ko.lproj/Localizable.strings; sourceTree = "<group>"; };
+		C1697F5B056E9EF0F0B0F8D7 /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "zh-Hans.lproj/Localizable.strings"; sourceTree = "<group>"; };
+		C4900CEBF48DBA7A11F4BB96 /* LICENSE */ = {isa = PBXFileReference; path = LICENSE; sourceTree = "<group>"; };
+		C81443F06695E3ED7F1EF54A /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		C845D05E629B48FDCBC77190 /* AIStudyCoach.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = AIStudyCoach.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		CC16DD6B309C70258E190ABF /* test.sh */ = {isa = PBXFileReference; lastKnownFileType = text.script.sh; path = test.sh; sourceTree = "<group>"; };
+		D09CC0E1F07B927D014ABCE9 /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "zh-Hans.lproj/InfoPlist.strings"; sourceTree = "<group>"; };
+		D4C483FC20E7CE5AF3B6E040 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		D5808158769B1E4A8D9F8A62 /* TideleafApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TideleafApp.swift; sourceTree = "<group>"; };
+		D84B536F9DA08D48346954F3 /* ConnectionForm.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConnectionForm.swift; sourceTree = "<group>"; };
+		ED2EFE83B28730102055498A /* Words.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Words.swift; sourceTree = "<group>"; };
+		F381FBCA0AF2AAA61F986B2F /* render.sh */ = {isa = PBXFileReference; lastKnownFileType = text.script.sh; path = render.sh; sourceTree = "<group>"; };
+		F5A96641DCBBE7921A02CB44 /* AIServices.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AIServices.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		005F98FEE256D81CD15768DB /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				3D731544523ACA6967A3DBCE /* AISetup.swift */,
+				76DCADBE4A6B2B54B4F97D0D /* Art.swift */,
+				450B5355314DFDB9B7D45603 /* Components.swift */,
+				D84B536F9DA08D48346954F3 /* ConnectionForm.swift */,
+				A5A88C649A33A5677F0364DD /* Dashboard.swift */,
+				A0336C0C4548162330A7FC2C /* Experiment.swift */,
+				07BAA97701D21EEB00124499 /* LessonScreen.swift */,
+				143AA54A454908E9269EE221 /* Panels.swift */,
+				AEE97C913000FE50343ED169 /* Settings.swift */,
+			);
+			path = UI;
+			sourceTree = "<group>";
+		};
+		0926B9BCCD258B495578F5B1 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				8B24BE4A0984616DE897BD6F /* AccountLogin.swift */,
+				BACB269C1B8811F88C39C0F7 /* ModelAPI.swift */,
+				3BB11E6B7C8D50E919EDBAF9 /* Purchases.swift */,
+				21DA3FBE6E52B420C69B5C8F /* Tutor.swift */,
+				ABC8CB4F80F906396524D25F /* Workspace.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		0988BF9506EC6C9EA3762255 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C845D05E629B48FDCBC77190 /* AIStudyCoach.app */,
+				3718A3E4B9F60FAFEC415506 /* TideleafUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		15C6C2C94F5B647630E30B26 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				F5A96641DCBBE7921A02CB44 /* AIServices.swift */,
+				9D778838FF592DF2A177742F /* Learning.swift */,
+				52DE6EEAFEBCCFD1D96AE5B7 /* Library.swift */,
+				ED2EFE83B28730102055498A /* Words.swift */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		23378386390B64AC2128F8D2 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				1CF03DEA73FDAC9B4BEB6921 /* AIAccounts.plist */,
+				94792389F5957B59A470E0D0 /* InfoPlist.strings */,
+				18202F752AC5031466A406CB /* Localizable.strings */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		454A8066339C5D01BE8379EE /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				005032BDC4162D9DBF2A5BCB /* Checks.swift */,
+				93981223FA162E7D15937789 /* ProviderChecks.swift */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		5A3121DC2305086BCBE32A0C /* Tideleaf */ = {
+			isa = PBXGroup;
+			children = (
+				36F68FC3AC9A4D11C13DC7DF /* Assets.xcassets */,
+				A1C3B77CD4689EA6CA75A185 /* PrivacyInfo.xcprivacy */,
+				D5808158769B1E4A8D9F8A62 /* TideleafApp.swift */,
+				15C6C2C94F5B647630E30B26 /* Core */,
+				23378386390B64AC2128F8D2 /* Resources */,
+				0926B9BCCD258B495578F5B1 /* Services */,
+				005F98FEE256D81CD15768DB /* UI */,
+			);
+			path = Tideleaf;
+			sourceTree = "<group>";
+		};
+		77F6253A2FEAC9D0CAA0598E = {
+			isa = PBXGroup;
+			children = (
+				C4900CEBF48DBA7A11F4BB96 /* LICENSE */,
+				541F4947942DE1376EC999FD /* NOTICE */,
+				C81443F06695E3ED7F1EF54A /* README.md */,
+				7DB9836E317B1717941DDA5D /* Docs */,
+				B897FC9625E1C18BC2E8F645 /* scripts */,
+				82EF2D8BB73186F5A1497C84 /* StoreKit */,
+				454A8066339C5D01BE8379EE /* Tests */,
+				5A3121DC2305086BCBE32A0C /* Tideleaf */,
+				B1520045B39B32B663AEA749 /* UITests */,
+				0988BF9506EC6C9EA3762255 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		7DB9836E317B1717941DDA5D /* Docs */ = {
+			isa = PBXGroup;
+			children = (
+				A8240D9CA8C5847C38388429 /* Providers.md */,
+				5CB9520F3CF6305E6A265FC0 /* Release.md */,
+			);
+			path = Docs;
+			sourceTree = "<group>";
+		};
+		82EF2D8BB73186F5A1497C84 /* StoreKit */ = {
+			isa = PBXGroup;
+			children = (
+				AAF7AFD0BE1E4EDBA331FEB6 /* Tideleaf.storekit */,
+			);
+			path = StoreKit;
+			sourceTree = "<group>";
+		};
+		B1520045B39B32B663AEA749 /* UITests */ = {
+			isa = PBXGroup;
+			children = (
+				07F50EB5F4F8EC19760E1AB8 /* Flows.swift */,
+			);
+			path = UITests;
+			sourceTree = "<group>";
+		};
+		B897FC9625E1C18BC2E8F645 /* scripts */ = {
+			isa = PBXGroup;
+			children = (
+				17EF6F6FF7A619546AA444A0 /* First-Use.command */,
+				B11310AAE7F453E9045486B7 /* ios-check.sh */,
+				45D8C1943067614E860FADD3 /* mac-preview.sh */,
+				60B7FB5E9CE1BE54C3FD8EB8 /* package-source.sh */,
+				F381FBCA0AF2AAA61F986B2F /* render.sh */,
+				6AA597610479F513F661C55D /* Render.swift */,
+				CC16DD6B309C70258E190ABF /* test.sh */,
+				4F9D4CC2CFC9B041DAF526D2 /* verify.py */,
+			);
+			path = scripts;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		8BBB79E6E6071064ABFBD69F /* AIStudyCoach */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DD57C39068015718596CF250 /* Build configuration list for PBXNativeTarget "AIStudyCoach" */;
+			buildPhases = (
+				1EEC6D74AE4D65E91529EF32 /* Sources */,
+				B7AD194930A4428CA0100798 /* Resources */,
+				F207705413B2411CD4996D3A /* Bundle corresponding source */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AIStudyCoach;
+			packageProductDependencies = (
+			);
+			productName = AIStudyCoach;
+			productReference = C845D05E629B48FDCBC77190 /* AIStudyCoach.app */;
+			productType = "com.apple.product-type.application";
+		};
+		D1FB8C78D592FF3D356C83CB /* TideleafUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CD8D985610A35A06426CAA5B /* Build configuration list for PBXNativeTarget "TideleafUITests" */;
+			buildPhases = (
+				2E0102A39887E03720716E6D /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				32DB5ECFD1D1A1C22032436E /* PBXTargetDependency */,
+			);
+			name = TideleafUITests;
+			packageProductDependencies = (
+			);
+			productName = TideleafUITests;
+			productReference = 3718A3E4B9F60FAFEC415506 /* TideleafUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		9144081D90B76DB401DA99BD /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+					8BBB79E6E6071064ABFBD69F = {
+						ProvisioningStyle = Automatic;
+					};
+					D1FB8C78D592FF3D356C83CB = {
+						ProvisioningStyle = Automatic;
+						TestTargetID = 8BBB79E6E6071064ABFBD69F;
+					};
+				};
+			};
+			buildConfigurationList = 5DEB2C9CD4E9E9B03C310FCE /* Build configuration list for PBXProject "Tideleaf" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				ja,
+				ko,
+				"zh-Hans",
+				"zh-Hant",
+			);
+			mainGroup = 77F6253A2FEAC9D0CAA0598E;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 0988BF9506EC6C9EA3762255 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				8BBB79E6E6071064ABFBD69F /* AIStudyCoach */,
+				D1FB8C78D592FF3D356C83CB /* TideleafUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		B7AD194930A4428CA0100798 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F4258FDDD7C088120435D852 /* AIAccounts.plist in Resources */,
+				46F10CFB3C4795BF077025AE /* Assets.xcassets in Resources */,
+				928496A8862C0401A2B7C33B /* InfoPlist.strings in Resources */,
+				E547BF8300F0943798F494BB /* LICENSE in Resources */,
+				A54FE93BC9BA22C769398A82 /* Localizable.strings in Resources */,
+				4CD7C21BBC4C3F3A54F8A8DB /* NOTICE in Resources */,
+				46704ACAA8A347CB339D92D6 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		F207705413B2411CD4996D3A /* Bundle corresponding source */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Bundle corresponding source";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(TARGET_BUILD_DIR)/$(UNLOCALIZED_RESOURCES_FOLDER_PATH)/AIStudyCoach-Source.zip",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -eu\n/bin/bash \"$SRCROOT/scripts/package-source.sh\" \"$TARGET_BUILD_DIR/$UNLOCALIZED_RESOURCES_FOLDER_PATH/AIStudyCoach-Source.zip\"\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1EEC6D74AE4D65E91529EF32 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				507389BD743E1A927AD717B0 /* AIServices.swift in Sources */,
+				BC23FA9C47C023A1D394CC2D /* AISetup.swift in Sources */,
+				AEC6730E15F9F537EC7ABD47 /* AccountLogin.swift in Sources */,
+				F140CEEBF0D4017954BEA2E3 /* Art.swift in Sources */,
+				D12B86BD8AB33DF228F6D7DB /* Components.swift in Sources */,
+				C9DE1433C4DAD2ED45CF0F5E /* ConnectionForm.swift in Sources */,
+				9450E9CF705A616B2CBBE66D /* Dashboard.swift in Sources */,
+				5E29C45A5EBBFB9AF021FF33 /* Experiment.swift in Sources */,
+				6E7FB0377F5EC46DF2034277 /* Learning.swift in Sources */,
+				72D6B7D339E1907E1FDFAAF5 /* LessonScreen.swift in Sources */,
+				DDE51E78C98F5D84F958707E /* Library.swift in Sources */,
+				6685C9DD193F50CCB076C8FA /* ModelAPI.swift in Sources */,
+				676CF514B0CE2CF838E9DC2D /* Panels.swift in Sources */,
+				DF0C8E8044D2F7AEC2508939 /* Purchases.swift in Sources */,
+				49D56339845433D06BF7D99C /* Settings.swift in Sources */,
+				CEEA94805E7E0DC6B65131B7 /* TideleafApp.swift in Sources */,
+				BDC5D4687F9EF62D9D953D07 /* Tutor.swift in Sources */,
+				2333C3BF213396FEBD4EED5A /* Words.swift in Sources */,
+				93B92CC5F4EFF69239206A43 /* Workspace.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2E0102A39887E03720716E6D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0A651E65E8BD86E545518520 /* Flows.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		32DB5ECFD1D1A1C22032436E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 8BBB79E6E6071064ABFBD69F /* AIStudyCoach */;
+			targetProxy = 516FE410E3C1037A2F2C7068 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		18202F752AC5031466A406CB /* Localizable.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				1604CEA838DC8F5D565DB3B0 /* en */,
+				9375496F51F1CB3731E17597 /* ja */,
+				BB20A16D9FC248B52674D6E0 /* ko */,
+				C1697F5B056E9EF0F0B0F8D7 /* zh-Hans */,
+				5E8E7C9D83CB1B44DBD3852E /* zh-Hant */,
+			);
+			name = Localizable.strings;
+			sourceTree = "<group>";
+		};
+		94792389F5957B59A470E0D0 /* InfoPlist.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				D4C483FC20E7CE5AF3B6E040 /* en */,
+				AD4A6AE2E017D3671492B0FC /* ja */,
+				89A415B8DC9560B5B1DD28E3 /* ko */,
+				D09CC0E1F07B927D014ABCE9 /* zh-Hans */,
+				45758ED15BB07A68CB840B36 /* zh-Hant */,
+			);
+			name = InfoPlist.strings;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		5B13F3573305D47F8C31DD93 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.tideleaf.study.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = AIStudyCoach;
+			};
+			name = Release;
+		};
+		6896957F19AB2FF41656D012 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 3;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 0.3.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		6CA2EA6DE20B4A3C40560BAC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_KEY_CFBundleDisplayName = "AI Study Coach";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © 2026 Tideleaf contributors. AGPL-3.0-only.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.tideleaf.study;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		7448F7893C5B6E23CBE2A703 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 3;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 0.3.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		78F44059543DEFAE8F4DF40D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_KEY_CFBundleDisplayName = "AI Study Coach";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © 2026 Tideleaf contributors. AGPL-3.0-only.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.tideleaf.study;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		816E3CE6E4DAA8D5A7B9989A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.tideleaf.study.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = AIStudyCoach;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		5DEB2C9CD4E9E9B03C310FCE /* Build configuration list for PBXProject "Tideleaf" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7448F7893C5B6E23CBE2A703 /* Debug */,
+				6896957F19AB2FF41656D012 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		CD8D985610A35A06426CAA5B /* Build configuration list for PBXNativeTarget "TideleafUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				816E3CE6E4DAA8D5A7B9989A /* Debug */,
+				5B13F3573305D47F8C31DD93 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		DD57C39068015718596CF250 /* Build configuration list for PBXNativeTarget "AIStudyCoach" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				78F44059543DEFAE8F4DF40D /* Debug */,
+				6CA2EA6DE20B4A3C40560BAC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 9144081D90B76DB401DA99BD /* Project object */;
+}

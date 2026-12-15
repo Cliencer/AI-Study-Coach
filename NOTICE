@@ -1,0 +1,26 @@
+AI Study Coach · AI 自学教练
+Copyright © 2026 Tideleaf contributors
+SPDX-License-Identifier: AGPL-3.0-only
+
+This independent, modified version is based in part on LearnHarness v0.8.0
+Copyright © 2026 Amos Blomqvist and LearnHarness contributors
+https://github.com/amosblomqvist/learnharness/tree/0aecb368fd47d4ad679949664c581cff74f9cce2
+
+Modified 2026-12-15. Ported portions of src/core/plan-tree.ts and
+src/core/question-core.ts to Swift (Tideleaf/Core/Learning.swift). Replaced
+the desktop runtime, presentation and branding. Added on-device storage,
+spaced review, optional model access, multilingual content and StoreKit.
+Modified 2026-12-15 (0.2.0). Updated the localized display names and
+original app icons. Rebuilt navigation, sheets, forms and adaptive
+layouts using SwiftUI system controls. Added dark appearance support.
+Modified 2026-12-15 (0.3.0). Added first-use AI setup, vendor and regional
+presets, browser authorization, connection checks and localized diagnostics.
+This is an independent adaptation. No affiliation or endorsement is implied.
+No upstream artwork, icons or trademark rights are included.
+
+The program is free software under the GNU Affero General Public License,
+version 3 only. You may redistribute and modify it under those terms.
+There is NO WARRANTY, including of MERCHANTABILITY or FITNESS FOR A
+PARTICULAR PURPOSE, to the extent permitted by law. See LICENSE.
+The corresponding source, project, build scripts and notices are provided
+in the included source archive. Access does not require a purchase.

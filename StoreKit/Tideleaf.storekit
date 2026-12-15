@@ -1,0 +1,101 @@
+{
+  "identifier": "D2CC9F55-C30D-4F40-9F46-02A1DE467564",
+  "nonRenewingSubscriptions": [],
+  "products": [
+    {
+      "displayPrice": "39.99",
+      "familyShareable": false,
+      "internalID": "540000001",
+      "localizations": [
+        {
+          "description": "Keep unlimited learning projects with a single purchase.",
+          "displayName": "AI Study Coach Plus Lifetime",
+          "locale": "en_US"
+        },
+        {
+          "description": "一次购买，永久解锁不限数量的学习项目。",
+          "displayName": "AI 自学教练 Plus 永久买断",
+          "locale": "zh_Hans"
+        },
+        {
+          "description": "一次購買，永久解鎖不限數量的學習專案。",
+          "displayName": "AI 自學教練 Plus 永久買斷",
+          "locale": "zh_Hant"
+        },
+        {
+          "description": "一度の購入で学習プロジェクト数が無制限になります。",
+          "displayName": "AI 学習コーチ Plus 買い切り",
+          "locale": "ja"
+        },
+        {
+          "description": "한 번 구매하고 학습 프로젝트를 제한 없이 만드세요.",
+          "displayName": "AI 학습 코치 Plus 평생 이용",
+          "locale": "ko"
+        }
+      ],
+      "productID": "app.tideleaf.plus.lifetime",
+      "referenceName": "Plus Lifetime",
+      "type": "NonConsumable"
+    }
+  ],
+  "settings": {
+    "_failTransactionsEnabled": false,
+    "_locale": "en_US",
+    "_storefront": "USA",
+    "_storeKitErrors": []
+  },
+  "subscriptionGroups": [
+    {
+      "id": "540000002",
+      "localizations": [],
+      "name": "AI Study Coach Plus",
+      "subscriptions": [
+        {
+          "adHocOffers": [],
+          "codeOffers": [],
+          "displayPrice": "3.99",
+          "familyShareable": false,
+          "groupNumber": 1,
+          "internalID": "540000003",
+          "introductoryOffer": null,
+          "localizations": [
+            {
+              "description": "Unlimited projects with individual review schedules each month.",
+              "displayName": "AI Study Coach Plus Monthly",
+              "locale": "en_US"
+            },
+            {
+              "description": "按月解锁不限数量的学习项目与独立复习安排。",
+              "displayName": "AI 自学教练 Plus 月订阅",
+              "locale": "zh_Hans"
+            },
+            {
+              "description": "每月解鎖不限數量的學習專案與獨立複習安排。",
+              "displayName": "AI 自學教練 Plus 月訂閱",
+              "locale": "zh_Hant"
+            },
+            {
+              "description": "月額でプロジェクト数が無制限。復習日程を個別に管理できます。",
+              "displayName": "AI 学習コーチ Plus 月額",
+              "locale": "ja"
+            },
+            {
+              "description": "프로젝트와 개별 복습 일정을 한 달간 제한 없이 사용하세요.",
+              "displayName": "AI 학습 코치 Plus 월간",
+              "locale": "ko"
+            }
+          ],
+          "productID": "app.tideleaf.plus.monthly",
+          "recurringSubscriptionPeriod": "P1M",
+          "referenceName": "Plus Monthly",
+          "subscriptionGroupID": "540000002",
+          "type": "RecurringSubscription"
+        }
+      ]
+    }
+  ],
+  "version": {
+    "major": 3,
+    "minor": 0
+  }
+}
